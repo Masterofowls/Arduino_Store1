@@ -1,0 +1,14 @@
+# robots.txt for search engine crawling
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/auth/
+Disallow: /accounts/
+Disallow: /api/cart/
+Disallow: /api/orders/
+
+# Sitemap
+Sitemap: https://arduino-store.example.com/sitemap.xml
+
+# Crawl delay (in seconds)
+Crawl-delay: 1

@@ -1,0 +1,34 @@
+# Sitemap XML for SEO
+# Place in static directory and configure in Django settings
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <!-- Home Page -->
+    <url>
+        <loc>https://arduino-store.example.com/</loc>
+        <lastmod>2024-01-15</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    
+    <!-- Categories -->
+    <url>
+        <loc>https://arduino-store.example.com/products</loc>
+        <lastmod>2024-01-15</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Sample Product with Image -->
+    <url>
+        <loc>https://arduino-store.example.com/product/arduino-uno-r3</loc>
+        <lastmod>2024-01-15</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://arduino-store.example.com/media/products/arduino-uno.jpg</image:loc>
+            <image:title>Arduino Uno R3</image:title>
+        </image:image>
+    </url>
+</urlset>
